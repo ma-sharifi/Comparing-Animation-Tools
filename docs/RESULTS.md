@@ -16,7 +16,7 @@ Run date: 2026-12-29. The shared specification passed. Remotion, GSAP, Rive, Hyp
 
 The GSAP, D3, and MapLibre output files were already present and independently validated. Their latest rebuild attempts were blocked because macOS rejected the installed Rollup native module's code signature, so this run does not report a render time for those three. Their output files remain available for review.
 
-Rive was built as an editable RML project using the official Rive CLI, uploaded to the account's Personal Files, and rendered to the same 900-frame contract. The local CLI render was used for the reported benchmark. An MP4 export directly from the subscribed editor has not yet been captured.
+Rive was built as an editable RML project using the official Rive CLI, uploaded to the account's Personal Files, and rendered to the same 900-frame contract. The local CLI render was used for the reported benchmark and is included in the repository. A second H.264 render completed in the subscribed Rive Cloud Renderer at 30 fps for 30 seconds; it remains available in the Rive file's **Completed** queue because the browser download did not produce a local workspace file.
 
 The measured time includes the successful adapter command and technical validation where recorded. It depends on this machine and should not be treated as a cross-machine performance score. The contact sheets show scene layouts and timing samples. Weighted ranking remains withheld until a reviewer rates the outputs in [human-ratings-template.csv](../reports/human-ratings-template.csv).
 

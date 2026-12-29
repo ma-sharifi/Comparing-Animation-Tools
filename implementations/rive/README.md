@@ -14,6 +14,10 @@ The adapter verifies the native project, captures its animation frames through t
 pnpm render:rive
 ```
 
-The captured output is `outputs/rive/persian-empire.mp4`. The standard benchmark validates codec, dimensions, frame rate, duration, audio, decode, and black frames. The CLI capture path is useful for reproducible local renders. The subscribed Rive editor also supports MP4 export; use it when the benchmark calls for the editor-export path.
+The captured output is `outputs/rive/persian-empire.mp4`. The standard benchmark validates codec, dimensions, frame rate, duration, audio, decode, and black frames. The CLI capture path is useful for reproducible local renders.
+
+## Subscribed editor export
+
+The animation was also rendered in the signed-in Rive editor Cloud Renderer as H.264 at 30 fps for 30 seconds. It is available in the file's Render Queue under **Completed**. The browser's download did not save a local copy into the workspace, so the committed MP4 above is the independently validated CLI render.
 
 `build-scene.ts` regenerates the source geometry SVG from the shared territory and location data. If those shared inputs change, regenerate the SVG and update the corresponding RML map layers in `project/scene.rml` before rendering.

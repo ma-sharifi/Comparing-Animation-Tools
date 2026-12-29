@@ -28,7 +28,7 @@ Remotion may need its pinned browser installed on first use: `pnpm exec remotion
 
 ## Results
 
-Latest outputs: 2026-12-29. Six adapters have validated silent H.264 videos at 1920 × 1080, 30 fps, and 900 frames. Each is 30 seconds long and passed full decode and black-frame checks. The Rive render was built from the uploaded native Rive project.
+Latest outputs: 2026-12-29. Six adapters have validated silent H.264 videos at 1920 × 1080, 30 fps, and 900 frames. Each is 30 seconds long and passed full decode and black-frame checks. The Rive render was built from the uploaded native Rive project. A second H.264 render also completed in the subscribed Rive Cloud Renderer and is available in that file's **Completed** queue.
 
 | Tool | Status | Elapsed | Output size |
 |---|---:|---:|---:|
