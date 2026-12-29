@@ -1,0 +1,95 @@
+{
+  "generatedAt": "2026-12-29T13:27:21.342Z",
+  "commit": null,
+  "host": {
+    "platform": "darwin",
+    "arch": "arm64",
+    "node": "v24.22.3"
+  },
+  "validation": {
+    "status": "PASS",
+    "output": "Shared benchmark specification is valid: 6 contiguous scenes, 900 frames, 1920x1080, 30 fps."
+  },
+  "totalElapsedSeconds": 180.83,
+  "implementations": [
+    {
+      "implementation": "remotion",
+      "status": "VALIDATED",
+      "reason": "",
+      "elapsedSeconds": 16.05,
+      "output": "outputs/remotion/persian-empire.mp4",
+      "sizeBytes": 2452128,
+      "command": "pnpm render:remotion"
+    },
+    {
+      "implementation": "gsap",
+      "status": "VALIDATED",
+      "reason": "",
+      "elapsedSeconds": 48.03,
+      "output": "outputs/gsap/persian-empire.mp4",
+      "sizeBytes": 2054643,
+      "command": "pnpm render:gsap"
+    },
+    {
+      "implementation": "rive",
+      "status": "NOT RUN",
+      "reason": "Native .riv authoring requires the Rive editor, and MP4 export requires its paid editor plan.",
+      "elapsedSeconds": 0,
+      "output": null,
+      "sizeBytes": null,
+      "command": "pnpm render:rive"
+    },
+    {
+      "implementation": "manim",
+      "status": "NOT RUN",
+      "reason": "Manim Community CLI is not installed (the available Python is 3.9; Manim 0.22 requires Python 3.11+).",
+      "elapsedSeconds": 0.01,
+      "output": null,
+      "sizeBytes": null,
+      "command": "pnpm render:manim"
+    },
+    {
+      "implementation": "hyperframes",
+      "status": "VALIDATED",
+      "reason": "",
+      "elapsedSeconds": 12.73,
+      "output": "outputs/hyperframes/persian-empire.mp4",
+      "sizeBytes": 4651082,
+      "command": "pnpm render:hyperframes"
+    },
+    {
+      "implementation": "d3",
+      "status": "VALIDATED",
+      "reason": "",
+      "elapsedSeconds": 47.96,
+      "output": "outputs/d3/persian-empire.mp4",
+      "sizeBytes": 2605659,
+      "command": "pnpm render:d3"
+    },
+    {
+      "implementation": "maplibre",
+      "status": "VALIDATED",
+      "reason": "",
+      "elapsedSeconds": 47.26,
+      "output": "outputs/maplibre/persian-empire.mp4",
+      "sizeBytes": 992832,
+      "command": "pnpm render:maplibre"
+    }
+  ],
+  "resourceMetrics": {
+    "memory": null,
+    "cpu": null,
+    "reason": "Peak memory and CPU utilization were not measured by the local adapters."
+  },
+  "scoring": {
+    "weights": {
+      "visualStoryboard": 0.4,
+      "technicalPerformance": 0.25,
+      "developerExperience": 0.2,
+      "operationalSuitability": 0.15
+    },
+    "status": "WITHHELD_PENDING_HUMAN_RATINGS_AND_VISUAL_REVIEW"
+  },
+  "ranking": "WITHHELD: enter human ratings and review contact sheets before ranking.",
+  "humanRatingsCsv": "reports/human-ratings-template.csv"
+}

@@ -1,0 +1,25 @@
+{
+  "fps": 30,
+  "totalFrames": 900,
+  "timebase": "integer-frame; endFrame is exclusive",
+  "easings": { "linear": "t", "cubicOut": "1-(1-t)^3", "cubicInOut": "4t^3 when t<0.5; 1-(-2t+2)^3/2 otherwise" },
+  "camera": [
+    { "id": "intro-drift", "startFrame": 0, "endFrame": 120, "from": { "center": [48.5,34], "scale": 0.96 }, "to": { "center": [48.5,34], "scale": 1.02 }, "easing": "cubicInOut" },
+    { "id": "homeland-zoom", "startFrame": 120, "endFrame": 270, "from": { "center": [48.5,34], "scale": 1.02 }, "to": { "center": [52.4,30.5], "scale": 1.72 }, "easing": "cubicInOut" },
+    { "id": "expansion-pan", "startFrame": 270, "endFrame": 480, "from": { "center": [52.4,30.5], "scale": 1.72 }, "to": { "center": [47.5,34.2], "scale": 1.20 }, "easing": "cubicInOut" },
+    { "id": "cities-settle", "startFrame": 480, "endFrame": 660, "from": { "center": [47.5,34.2], "scale": 1.20 }, "to": { "center": [48.5,33.2], "scale": 1.30 }, "easing": "cubicInOut" },
+    { "id": "route-view", "startFrame": 660, "endFrame": 810, "from": { "center": [48.5,33.2], "scale": 1.30 }, "to": { "center": [46.0,34.0], "scale": 1.05 }, "easing": "cubicInOut" },
+    { "id": "closing-zoomout", "startFrame": 810, "endFrame": 900, "from": { "center": [46.0,34.0], "scale": 1.05 }, "to": { "center": [48.5,34.0], "scale": 1.0 }, "easing": "cubicInOut" }
+  ],
+  "objects": [
+    { "id": "title", "startFrame": 12, "endFrame": 66, "from": { "x": 960, "y": 570, "scale": 0.88, "opacity": 0 }, "to": { "x": 960, "y": 520, "scale": 1, "opacity": 1 }, "easing": "cubicOut", "type": "text" },
+    { "id": "subtitle", "startFrame": 40, "endFrame": 88, "from": { "x": 960, "y": 640, "scale": 1, "opacity": 0 }, "to": { "x": 960, "y": 630, "scale": 1, "opacity": 1 }, "easing": "cubicOut", "type": "text" },
+    { "id": "homeland", "startFrame": 138, "endFrame": 198, "from": { "opacity": 0 }, "to": { "opacity": 0.82 }, "easing": "cubicOut", "type": "territory" },
+    { "id": "empire", "startFrame": 276, "endFrame": 420, "from": { "opacity": 0 }, "to": { "opacity": 0.72 }, "easing": "cubicInOut", "type": "territory" },
+    { "id": "persepolis", "startFrame": 492, "endFrame": 526, "from": { "scale": 0.3, "opacity": 0 }, "to": { "scale": 1, "opacity": 1 }, "easing": "cubicOut", "type": "marker" },
+    { "id": "babylon", "startFrame": 516, "endFrame": 550, "from": { "scale": 0.3, "opacity": 0 }, "to": { "scale": 1, "opacity": 1 }, "easing": "cubicOut", "type": "marker" },
+    { "id": "royal-road-west", "startFrame": 672, "endFrame": 750, "from": { "progress": 0, "opacity": 0 }, "to": { "progress": 1, "opacity": 1 }, "easing": "cubicInOut", "type": "path" },
+    { "id": "royal-road-east", "startFrame": 704, "endFrame": 770, "from": { "progress": 0, "opacity": 0 }, "to": { "progress": 1, "opacity": 1 }, "easing": "cubicInOut", "type": "path" },
+    { "id": "closing-fade", "startFrame": 870, "endFrame": 900, "from": { "opacity": 0 }, "to": { "opacity": 1 }, "easing": "linear", "type": "overlay" }
+  ]
+}

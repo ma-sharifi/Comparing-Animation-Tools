@@ -1,0 +1,8 @@
+{
+  "type": "FeatureCollection",
+  "name": "Illustrative Achaemenid route corridors",
+  "features": [
+    { "type": "Feature", "properties": { "id": "royal-road-west", "name": "Royal Road (schematic corridor)", "status": "illustrative", "historical": true, "certainty": "route corridor, not surveyed alignment" }, "geometry": { "type": "LineString", "coordinates": [[28.04,38.48],[30.5,38.0],[34.0,37.0],[37.0,35.8],[40.0,34.0],[44.42,32.54],[48.25,32.19]] } },
+    { "type": "Feature", "properties": { "id": "royal-road-east", "name": "Susa–Persepolis connection (schematic)", "status": "illustrative", "historical": true, "certainty": "route corridor, not surveyed alignment" }, "geometry": { "type": "LineString", "coordinates": [[48.25,32.19],[50.4,31.5],[52.89,29.94]] } }
+  ]
+}

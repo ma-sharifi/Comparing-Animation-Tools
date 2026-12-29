@@ -1,0 +1,10 @@
+{
+  "coordinateReferenceSystem": "OGC:CRS84",
+  "locations": [
+    { "id": "pasargadae", "name": "Pasargadae", "label": "PASARGADAE", "coordinates": [53.17, 30.20], "type": "royal-capital", "sourceNote": "Approximate archaeological site coordinates." },
+    { "id": "persepolis", "name": "Persepolis", "label": "PERSEPOLIS", "coordinates": [52.89, 29.94], "type": "ceremonial-center", "sourceNote": "Approximate archaeological site coordinates." },
+    { "id": "babylon", "name": "Babylon", "label": "BABYLON", "coordinates": [44.42, 32.54], "type": "major-city", "sourceNote": "Approximate archaeological site coordinates near Hillah, Iraq." },
+    { "id": "susa", "name": "Susa", "label": "SUSA", "coordinates": [48.25, 32.19], "type": "royal-city", "sourceNote": "Approximate archaeological site coordinates." },
+    { "id": "sardis", "name": "Sardis", "label": "SARDIS", "coordinates": [28.04, 38.48], "type": "western-endpoint", "sourceNote": "Approximate archaeological site coordinates." }
+  ]
+}

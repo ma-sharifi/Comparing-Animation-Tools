@@ -1,0 +1,13 @@
+{
+  "title": "How the Persian Empire Expanded",
+  "historicalSnapshot": "Achaemenid Empire around 500 BCE (approximate schematic extent)",
+  "format": { "width": 1920, "height": 1080, "fps": 30, "frames": 900, "durationSeconds": 30, "container": "mp4", "videoCodec": "h264", "audio": false },
+  "scenes": [
+    { "id": "intro", "title": "Introduction", "startFrame": 0, "endFrame": 120, "beats": ["Parchment field", "The Persian Empire", "From a small kingdom to a vast empire"] },
+    { "id": "homeland", "title": "The Persian homeland", "startFrame": 120, "endFrame": 270, "beats": ["Highlight Persis", "Locate Pasargadae", "Move camera toward homeland"] },
+    { "id": "expansion", "title": "Territorial expansion", "startFrame": 270, "endFrame": 480, "beats": ["Reveal approximate Achaemenid extent", "The Expansion of Persia", "Move camera west to east"] },
+    { "id": "cities", "title": "Important cities", "startFrame": 480, "endFrame": 660, "beats": ["Persepolis marker and label", "Babylon marker and label", "Shared architectural line illustrations"] },
+    { "id": "routes", "title": "Trade routes", "startFrame": 660, "endFrame": 810, "beats": ["Draw schematic Royal Road corridor", "Animate markers", "Keep all geometry legible"] },
+    { "id": "closing", "title": "Closing", "startFrame": 810, "endFrame": 900, "beats": ["Zoom out to full extent", "The Persian Empire", "Fade to parchment"] }
+  ]
+}

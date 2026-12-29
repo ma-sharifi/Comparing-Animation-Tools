@@ -1,0 +1,87 @@
+[
+  {
+    "implementation": "remotion",
+    "status": "VALIDATED",
+    "metadata": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 900,
+      "duration": 30,
+      "audioPresent": false,
+      "blackIntervals": 0
+    },
+    "reason": ""
+  },
+  {
+    "implementation": "gsap",
+    "status": "VALIDATED",
+    "metadata": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 900,
+      "duration": 30,
+      "audioPresent": false,
+      "blackIntervals": 0
+    },
+    "reason": ""
+  },
+  {
+    "implementation": "rive",
+    "status": "NOT RUN",
+    "reason": "MP4 output not present"
+  },
+  {
+    "implementation": "manim",
+    "status": "NOT RUN",
+    "reason": "MP4 output not present"
+  },
+  {
+    "implementation": "hyperframes",
+    "status": "VALIDATED",
+    "metadata": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 900,
+      "duration": 30,
+      "audioPresent": false,
+      "blackIntervals": 0
+    },
+    "reason": ""
+  },
+  {
+    "implementation": "d3",
+    "status": "VALIDATED",
+    "metadata": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 900,
+      "duration": 30,
+      "audioPresent": false,
+      "blackIntervals": 0
+    },
+    "reason": ""
+  },
+  {
+    "implementation": "maplibre",
+    "status": "VALIDATED",
+    "metadata": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 900,
+      "duration": 30,
+      "audioPresent": false,
+      "blackIntervals": 0
+    },
+    "reason": ""
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "historyId": "88e6568b-7294-49d5-b6e2-f0507f548d48",
+  "currentRevision": "46611fe0-3e74-4d5e-994c-d69586c467dc",
+  "pendingChanges": false,
+  "files": {
+    "index.html": {
+      "hash": "745a09e7983978cc0182ce56eef796a8fe9038a3305bb2cba957907a407effcb",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/74/745a09e7983978cc0182ce56eef796a8fe9038a3305bb2cba957907a407effcb"
+    },
+    "assets/column.svg": {
+      "hash": "b72751d81a2e51296681a9f1fedb89ce2a9c8b4b65fd1ac8884b3e0200b5e6e6",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/b7/b72751d81a2e51296681a9f1fedb89ce2a9c8b4b65fd1ac8884b3e0200b5e6e6"
+    },
+    "assets/parchment.svg": {
+      "hash": "4d33feadea3a3ccc72647e86392c39cd2adbc90dc4363895785454482759dede",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/4d/4d33feadea3a3ccc72647e86392c39cd2adbc90dc4363895785454482759dede"
+    },
+    "lib/gsap.min.js": {
+      "hash": "3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+    },
+    "data/locations.json": {
+      "hash": "f8a0e4737f64f2b35658e41152d95c30dd434a3e0fe305197677f3a481c80dde",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/f8/f8a0e4737f64f2b35658e41152d95c30dd434a3e0fe305197677f3a481c80dde"
+    },
+    "data/routes.geojson": {
+      "hash": "22ddf25e51fc09f18a501932a42c9d47e092d31e0997896d33f8c4fd521765cb",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/22/22ddf25e51fc09f18a501932a42c9d47e092d31e0997896d33f8c4fd521765cb"
+    },
+    "data/territories.geojson": {
+      "hash": "693cceb59fc86b091b53ed2aea9d5ab33e77432e47570f28c998de45e12f4e89",
+      "content": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/69/693cceb59fc86b091b53ed2aea9d5ab33e77432e47570f28c998de45e12f4e89"
+    }
+  },
+  "revisions": {
+    "58658794-c07b-4449-aff9-3d10528c1e66": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798549415326,
+      "endedAt": 1798549415329,
+      "files": {
+        "assets/column.svg": {
+          "before": null,
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/b7/b72751d81a2e51296681a9f1fedb89ce2a9c8b4b65fd1ac8884b3e0200b5e6e6"
+        },
+        "assets/parchment.svg": {
+          "before": null,
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/4d/4d33feadea3a3ccc72647e86392c39cd2adbc90dc4363895785454482759dede"
+        },
+        "index.html": {
+          "before": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/25/2540525a61d690657c3cddb245a723b215a14073cad6939d897af6476011c421",
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/94/9494a8d6b69ca9f456bea12ace4a1393eb709ac57d0a16f7cbe2f1e006ae68dd"
+        },
+        "lib/gsap.min.js": {
+          "before": null,
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+        }
+      }
+    },
+    "fa1107a2-8476-4746-8e35-52ab09a091d2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798549520840,
+      "endedAt": 1798549520845,
+      "files": {
+        "data/locations.json": {
+          "before": null,
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/f8/f8a0e4737f64f2b35658e41152d95c30dd434a3e0fe305197677f3a481c80dde"
+        },
+        "data/routes.geojson": {
+          "before": null,
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/22/22ddf25e51fc09f18a501932a42c9d47e092d31e0997896d33f8c4fd521765cb"
+        },
+        "data/territories.geojson": {
+          "before": null,
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/69/693cceb59fc86b091b53ed2aea9d5ab33e77432e47570f28c998de45e12f4e89"
+        },
+        "index.html": {
+          "before": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/94/9494a8d6b69ca9f456bea12ace4a1393eb709ac57d0a16f7cbe2f1e006ae68dd",
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/74/745a09e7983978cc0182ce56eef796a8fe9038a3305bb2cba957907a407effcb"
+        }
+      }
+    },
+    "46611fe0-3e74-4d5e-994c-d69586c467dc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798550725537,
+      "endedAt": 1798550725538,
+      "files": {
+        "lib/gsap.min.js": {
+          "before": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+          "after": "/Users/mahdi/.cache/hyperframes/history/88e6568b-7294-49d5-b6e2-f0507f548d48/blobs/3d/3d1bea374ab1b703cc5c4105358eec63c4465efdc573931dc116e34a0a190c1b"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "6fd618bf-0194-458d-92b3-03ce9dcc04a1",
+      "completedAt": 1798550735970,
+      "output": "/Users/mahdi/dev/Comparing-Animation-Tools/outputs/hyperframes/persian-empire.mp4",
+      "status": "completed",
+      "revision": "46611fe0-3e74-4d5e-994c-d69586c467dc"
+    },
+    "retainedRevisions": [
+      "46611fe0-3e74-4d5e-994c-d69586c467dc",
+      "fa1107a2-8476-4746-8e35-52ab09a091d2"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

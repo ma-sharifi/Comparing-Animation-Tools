@@ -1,0 +1,7 @@
+packages:
+  - implementations/*
+allowBuilds:
+  esbuild: true
+  puppeteer: true
+minimumReleaseAgeExclude:
+  - hyperframes@0.10.81

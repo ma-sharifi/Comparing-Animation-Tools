@@ -1,0 +1,12 @@
+{
+  "enabledByDefault": false,
+  "sharedPrompt": "Create a high-quality illustrated historical documentary animation about the approximate Achaemenid Empire around 500 BCE. Use the supplied parchment map, warm sand, dark brown, muted gold and Persian blue palette, refined serif title typography, and measured camera movement. Show the Persian homeland, gradual imperial expansion, Pasargadae, Persepolis, Babylon, and schematic Royal Road corridors. Treat the map as an interpretive historical schematic with no modern political borders. Match the 30-second six-scene storyboard and do not invent additional labels or geography.",
+  "referenceAssets": ["assets/textures/parchment.svg", "assets/illustrations/column.svg"],
+  "providers": [
+    { "id": "runway", "enabled": false, "credentialEnv": "RUNWAY_API_KEY", "modelVersion": null },
+    { "id": "kling", "enabled": false, "credentialEnv": "KLING_API_KEY", "modelVersion": null },
+    { "id": "veo", "enabled": false, "credentialEnv": "GOOGLE_API_KEY", "modelVersion": null },
+    { "id": "fal", "enabled": false, "credentialEnv": "FAL_KEY", "modelVersion": null }
+  ],
+  "record": ["provider", "modelVersion", "settings", "seedWhenSupported", "resolution", "durationSeconds", "cost", "rawOutputPath", "promptHash", "referenceAssetHashes", "nondeterministic"]
+}

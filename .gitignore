@@ -1,0 +1,13 @@
+node_modules/
+.pnpm-store/
+.venv/
+__pycache__/
+*.pyc
+.env
+outputs/*/*.mp4
+outputs/*/frames/
+outputs/*/benchmark-log.json
+reports/contact-sheets/*
+implementations/hyperframes/assets/
+implementations/hyperframes/data/
+implementations/hyperframes/lib/gsap.min.js

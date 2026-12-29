@@ -1,0 +1,8 @@
+{
+  "canvas": { "width": 1920, "height": 1080, "fps": 30, "frames": 900 },
+  "colors": { "parchment": "#E8D7B3", "parchmentLight": "#F4E9D1", "ink": "#34251B", "mutedInk": "#6E5843", "gold": "#B88A3B", "goldLight": "#D6B66C", "persianBlue": "#315E70", "sea": "#C3D0C5", "land": "#D8C59A", "empire": "#B88A3B", "homeland": "#315E70", "route": "#8D4C2B" },
+  "fonts": { "display": "Georgia", "body": "Arial" },
+  "type": { "titlePx": 86, "subtitlePx": 34, "sceneTitlePx": 42, "locationPx": 22, "tracking": 4 },
+  "map": { "projection": "equirectangular-schematic", "bounds": [24, 73, 23, 45], "padding": 130 },
+  "easing": { "smooth": "cubicInOut", "enter": "cubicOut", "fade": "linear" }
+}
