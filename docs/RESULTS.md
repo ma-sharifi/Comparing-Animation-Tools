@@ -1,21 +1,23 @@
 # Results
 
-The initial environment had no FFmpeg/ffprobe and no Manim executable. FFmpeg 9.1 and the pinned browser were installed during implementation. Remotion, GSAP, D3, MapLibre, and HyperFrames have source adapters and have produced 30-second H.264 outputs in the current workspace. Manim remains unavailable because the installed Python is 3.9; Manim Community 0.22.1 needs Python 3.11+. Rive remains `NOT RUN` because no editable `.riv` source/editor session is available.
+## Latest run
 
-## Latest machine run
+Run date: 2026-12-29. The shared specification passed. Remotion, GSAP, Rive, HyperFrames, D3.js, and MapLibre GL JS each have a validated silent H.264 MP4: 1920 × 1080, 30 fps, 900 frames, 30 seconds. All six passed ffprobe metadata checks, full decode, and black-frame checks. Manim is `NOT RUN` because the available Python is 3.9 and Manim Community 0.22.1 requires Python 3.11+.
 
-Run date: 2026-12-29. The shared specification passed. Each rendered output was checked with ffprobe and a full decode; all five report H.264, 1920 × 1080, 30/1 fps, 900 frames, 30.0 seconds, no audio, and no black intervals.
-
-| Tool | Status | Elapsed run time | File size |
+| Tool | Status | Successful render time (s) | File size (bytes) |
 |---|---:|---:|---:|
-| Remotion | VALIDATED | 16.05 s | 2,452,128 bytes |
-| GSAP | VALIDATED | 48.03 s | 2,054,643 bytes |
-| HyperFrames | VALIDATED | 12.73 s | 4,651,082 bytes |
-| D3.js | VALIDATED | 47.96 s | 2,605,659 bytes |
-| MapLibre GL JS | VALIDATED | 47.26 s | 992,832 bytes |
+| Remotion | VALIDATED | 17.17 | 2,452,128 |
+| GSAP | VALIDATED | — | 2,054,643 |
+| Rive CLI | VALIDATED | 43.97 | 1,891,065 |
+| HyperFrames | VALIDATED | 13.42 | 4,651,082 |
+| D3.js | VALIDATED | — | 2,605,659 |
+| MapLibre GL JS | VALIDATED | — | 992,832 |
 | Manim | NOT RUN | — | — |
-| Rive | NOT RUN | — | — |
 
-The elapsed values include the adapter command and technical validation; they are machine-specific and not standalone render-engine benchmarks. The contact sheets show the scene layouts and timing samples. A provisional technical recommendation is **Remotion** for reusable educational production: it delivered the specified frame contract, has frame-based components and scene sequencing, and is straightforward to extend with the shared typed React system. HyperFrames had the shortest measured command time, but the output differences and missing human ratings prevent an overall winner claim. The weighted score remains withheld until a reviewer rates the contact sheets and videos using the CSV template.
+The GSAP, D3, and MapLibre output files were already present and independently validated. Their latest rebuild attempts were blocked because macOS rejected the installed Rollup native module's code signature, so this run does not report a render time for those three. Their output files remain available for review.
 
-Run `pnpm benchmark` after installing requirements in [SETUP.md](SETUP.md). It writes the latest machine run to `reports/benchmark.json`, `reports/benchmark.md`, `reports/comparison.html`, and contact sheets. A missing output is reported as `NOT RUN`; it is never scored as zero. The recommendation remains provisional until human ratings and scene review are recorded.
+Rive was built as an editable RML project using the official Rive CLI, uploaded to the account's Personal Files, and rendered to the same 900-frame contract. The local CLI render was used for the reported benchmark. An MP4 export directly from the subscribed editor has not yet been captured.
+
+The measured time includes the successful adapter command and technical validation where recorded. It depends on this machine and should not be treated as a cross-machine performance score. The contact sheets show scene layouts and timing samples. Weighted ranking remains withheld until a reviewer rates the outputs in [human-ratings-template.csv](../reports/human-ratings-template.csv).
+
+Run `pnpm benchmark` after installing the requirements in [SETUP.md](SETUP.md). The latest report is [benchmark.md](../reports/benchmark.md), and the synchronized review page is [comparison.html](../reports/comparison.html).

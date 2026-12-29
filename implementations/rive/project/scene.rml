@@ -1,0 +1,324 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:110" styleId="0:200" width="1920" height="1080" name="PersianEmpire" id="0:1">
+        <Node opacity="0" name="Intro" id="0:50">
+            <Text x="960" y="490" width="1500" height="120" originX="0.5" originY="0.5" sizingValue="fixed" alignValue="center" name="Title" id="0:82">
+                <TextStylePaint fontSize="86" fontAssetId="0:80" name="Title Style" id="0:81">
+                    <Fill name="Fill" id="0:201"><SolidColor colorValue="FF34251B" name="Color" id="0:202"/></Fill>
+                    <TextStyleAxis tag="2003265652" axisValue="650" name="Weight" id="0:203"/>
+                </TextStylePaint>
+                <TextValueRun styleId="0:81" text="The Persian Empire" name="Run" id="0:204"/>
+            </Text>
+            <Text x="960" y="600" width="1450" height="70" originX="0.5" originY="0.5" sizingValue="fixed" alignValue="center" name="Subtitle" id="0:84">
+                <TextStylePaint fontSize="34" fontAssetId="0:80" name="Subtitle Style" id="0:83">
+                    <Fill name="Fill" id="0:205"><SolidColor colorValue="FF6E5843" name="Color" id="0:206"/></Fill>
+                    <TextStyleAxis tag="2003265652" axisValue="450" name="Weight" id="0:207"/>
+                </TextStylePaint>
+                <TextValueRun styleId="0:83" text="From a small kingdom to a vast empire" name="Run" id="0:208"/>
+            </Text>
+        </Node>
+        <Node opacity="0" name="Homeland Heading" id="0:60">
+            <Text x="960" y="145" width="1450" height="70" originX="0.5" originY="0.5" sizingValue="fixed" alignValue="center" name="Homeland Title" id="0:62">
+                <TextStylePaint fontSize="42" fontAssetId="0:80" letterSpacing="4" name="Homeland Style" id="0:61">
+                    <Fill name="Fill" id="0:209"><SolidColor colorValue="FF34251B" name="Color" id="0:210"/></Fill>
+                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight" id="0:211"/>
+                </TextStylePaint>
+                <TextValueRun styleId="0:61" text="THE PERSIAN HOMELAND" name="Run" id="0:212"/>
+            </Text>
+        </Node>
+        <Node opacity="0" name="Expansion Heading" id="0:63">
+            <Text x="960" y="145" width="1450" height="70" originX="0.5" originY="0.5" sizingValue="fixed" alignValue="center" name="Expansion Title" id="0:65">
+                <TextStylePaint fontSize="42" fontAssetId="0:80" letterSpacing="4" name="Expansion Style" id="0:64">
+                    <Fill name="Fill" id="0:213"><SolidColor colorValue="FF34251B" name="Color" id="0:214"/></Fill>
+                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight" id="0:215"/>
+                </TextStylePaint>
+                <TextValueRun styleId="0:64" text="THE EXPANSION OF PERSIA" name="Run" id="0:216"/>
+            </Text>
+        </Node>
+        <Node opacity="0" name="Routes Heading" id="0:66">
+            <Text x="960" y="145" width="1450" height="70" originX="0.5" originY="0.5" sizingValue="fixed" alignValue="center" name="Routes Title" id="0:68">
+                <TextStylePaint fontSize="42" fontAssetId="0:80" letterSpacing="4" name="Routes Style" id="0:67">
+                    <Fill name="Fill" id="0:217"><SolidColor colorValue="FF34251B" name="Color" id="0:218"/></Fill>
+                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight" id="0:219"/>
+                </TextStylePaint>
+                <TextValueRun styleId="0:67" text="ROUTES AS CORRIDORS" name="Run" id="0:220"/>
+            </Text>
+        </Node>
+        <Node opacity="0" name="Closing" id="0:69">
+            <Text x="960" y="525" width="1500" height="120" originX="0.5" originY="0.5" sizingValue="fixed" alignValue="center" name="Closing Title" id="0:71">
+                <TextStylePaint fontSize="82" fontAssetId="0:80" letterSpacing="3" name="Closing Style" id="0:70">
+                    <Fill name="Fill" id="0:221"><SolidColor colorValue="FF34251B" name="Color" id="0:222"/></Fill>
+                    <TextStyleAxis tag="2003265652" axisValue="650" name="Weight" id="0:223"/>
+                </TextStylePaint>
+                <TextValueRun styleId="0:70" text="The Persian Empire" name="Run" id="0:224"/>
+            </Text>
+        </Node>
+        <Text x="78" y="1010" width="1050" height="30" originY="0.5" sizingValue="fixed" name="Historical Caption" id="0:73">
+            <TextStylePaint fontSize="16" fontAssetId="0:80" letterSpacing="2" name="Caption Style" id="0:72">
+                <Fill name="Fill" id="0:225"><SolidColor colorValue="FF6E5843" name="Color" id="0:226"/></Fill>
+                <TextStyleAxis tag="2003265652" axisValue="550" name="Weight" id="0:227"/>
+            </TextStylePaint>
+            <TextValueRun styleId="0:72" text="ACHAEMENID EMPIRE  ·  APPROX. 500 BCE  ·  SCHEMATIC EXTENT" name="Run" id="0:228"/>
+        </Text>
+        <Shape x="960" y="540" opacity="0" name="Parchment Fade" id="0:101">
+            <Rectangle originX="0.5" originY="0.5" width="1920" height="1080" name="Path" id="0:229"/>
+            <Fill name="Fill" id="0:230"><SolidColor colorValue="FFE8D7B3" name="Color" id="0:231"/></Fill>
+        </Shape>
+        <Node name="MapWorld" opacity="0" id="0:10">
+            <Node name="Cities" id="0:20">
+                <Node opacity="0" name="city-babylon" id="0:21">
+                    <Shape x="885.9" y="586.5" name="circle" id="0:232">
+                        <Ellipse originX="0.5" originY="0.5" width="20" height="20" name="Path" id="0:233"/>
+                        <Fill name="Fill" id="0:234">
+                            <SolidColor colorValue="FFF4E9D1" name="Color" id="0:235"/>
+                        </Fill>
+                        <Stroke thickness="4" name="Stroke" id="0:236">
+                            <SolidColor colorValue="FF34251B" name="Color" id="0:237"/>
+                        </Stroke>
+                    </Shape>
+                    <Text x="907" y="570" width="260" height="40" sizingValue="fixed" name="Babylon Label" id="0:96">
+                        <TextStylePaint fontSize="22" fontAssetId="0:80" letterSpacing="2" name="Babylon Style" id="0:95">
+                            <Fill name="Fill" id="0:238"><SolidColor colorValue="FF34251B" name="Color" id="0:239"/></Fill>
+                            <TextStyleAxis tag="2003265652" axisValue="600" name="Weight" id="0:240"/>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:95" text="BABYLON" name="Run" id="0:241"/>
+                    </Text>
+                </Node>
+                <Node opacity="0" name="city-persepolis" id="0:22">
+                    <Shape x="1039.7" y="633.7" name="circle" id="0:242">
+                        <Ellipse originX="0.5" originY="0.5" width="20" height="20" name="Path" id="0:243"/>
+                        <Fill name="Fill" id="0:244">
+                            <SolidColor colorValue="FFF4E9D1" name="Color" id="0:245"/>
+                        </Fill>
+                        <Stroke thickness="4" name="Stroke" id="0:246">
+                            <SolidColor colorValue="FF34251B" name="Color" id="0:247"/>
+                        </Stroke>
+                    </Shape>
+                    <Text x="1061" y="616" width="300" height="40" sizingValue="fixed" name="Persepolis Label" id="0:98">
+                        <TextStylePaint fontSize="22" fontAssetId="0:80" letterSpacing="2" name="Persepolis Style" id="0:97">
+                            <Fill name="Fill" id="0:248"><SolidColor colorValue="FF34251B" name="Color" id="0:249"/></Fill>
+                            <TextStyleAxis tag="2003265652" axisValue="600" name="Weight" id="0:250"/>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:97" text="PERSEPOLIS" name="Run" id="0:251"/>
+                    </Text>
+                </Node>
+                <Node opacity="0" name="city-pasargadae" id="0:23">
+                    <Shape x="1044.8" y="629" name="circle" id="0:252">
+                        <Ellipse originX="0.5" originY="0.5" width="20" height="20" name="Path" id="0:253"/>
+                        <Fill name="Fill" id="0:254">
+                            <SolidColor colorValue="FFF4E9D1" name="Color" id="0:255"/>
+                        </Fill>
+                        <Stroke thickness="4" name="Stroke" id="0:256">
+                            <SolidColor colorValue="FF34251B" name="Color" id="0:257"/>
+                        </Stroke>
+                    </Shape>
+                    <Text x="1066" y="643" width="310" height="40" sizingValue="fixed" name="Pasargadae Label" id="0:100">
+                        <TextStylePaint fontSize="22" fontAssetId="0:80" letterSpacing="2" name="Pasargadae Style" id="0:99">
+                            <Fill name="Fill" id="0:258"><SolidColor colorValue="FF34251B" name="Color" id="0:259"/></Fill>
+                            <TextStyleAxis tag="2003265652" axisValue="600" name="Weight" id="0:260"/>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:99" text="PASARGADAE" name="Run" id="0:261"/>
+                    </Text>
+                </Node>
+            </Node>
+            <Node opacity="0" name="Routes" id="0:30">
+                <Node name="royal-road-east" id="0:262">
+                    <Shape x="997.6" y="613.3" name="path" id="0:263">
+                        <PointsPath name="Path" id="0:264">
+                            <StraightVertex x="-42.1" y="-20.4" id="0:265"/>
+                            <StraightVertex x="-3.09998" y="-7.90002" id="0:266"/>
+                            <StraightVertex x="42.1" y="20.4" id="0:267"/>
+                        </PointsPath>
+                        <Stroke thickness="5" cap="round" join="round" name="Stroke" id="0:268">
+                            <SolidColor colorValue="FF8D4C2B" name="Color" id="0:269"/>
+                        </Stroke>
+                    </Shape>
+                </Node>
+                <Node name="royal-road-west" id="0:270">
+                    <Shape x="772.05" y="535.8" name="path" id="0:271">
+                        <PointsPath name="Path" id="0:272">
+                            <StraightVertex x="-183.45" y="-57.1" id="0:273"/>
+                            <StraightVertex x="-138.75" y="-48.4001" id="0:274"/>
+                            <StraightVertex x="-75.25" y="-30.3" id="0:275"/>
+                            <StraightVertex x="-20.75" y="-8.50006" id="0:276"/>
+                            <StraightVertex x="33.65" y="24.2" id="0:277"/>
+                            <StraightVertex x="113.85" y="50.7" id="0:278"/>
+                            <StraightVertex x="183.45" y="57.1" id="0:279"/>
+                        </PointsPath>
+                        <Stroke thickness="5" cap="round" join="round" name="Stroke" id="0:280">
+                            <SolidColor colorValue="FF8D4C2B" name="Color" id="0:281"/>
+                        </Stroke>
+                    </Shape>
+                </Node>
+            </Node>
+            <Node opacity="0" name="Homeland" id="0:40">
+                <Shape x="1037.15" y="659.85" name="path" id="0:282">
+                    <PointsPath isClosed="true" name="Path" id="0:283">
+                        <StraightVertex x="-68.0499" y="27.25" id="0:284"/>
+                        <StraightVertex x="-49.9499" y="-45.35" id="0:285"/>
+                        <StraightVertex x="4.55005" y="-63.55" id="0:286"/>
+                        <StraightVertex x="68.05" y="-27.25" id="0:287"/>
+                        <StraightVertex x="58.9501" y="36.25" id="0:288"/>
+                        <StraightVertex x="4.55005" y="63.55" id="0:289"/>
+                    </PointsPath>
+                    <Fill name="Fill" id="0:290">
+                        <SolidColor colorValue="FF315E70" name="Color" id="0:291"/>
+                    </Fill>
+                </Shape>
+            </Node>
+            <Node opacity="0" name="Empire" id="0:41">
+                <Shape x="973.6" y="569.05" name="path" id="0:292">
+                    <PointsPath isClosed="true" name="Path" id="0:293">
+                        <StraightVertex x="-403.9" y="-45.35" id="0:294"/>
+                        <StraightVertex x="-394.8" y="-127.05" id="0:295"/>
+                        <StraightVertex x="-349.4" y="-163.35" id="0:296"/>
+                        <StraightVertex x="-276.8" y="-172.45" id="0:297"/>
+                        <StraightVertex x="-222.3" y="-145.15" id="0:298"/>
+                        <StraightVertex x="-167.9" y="-163.35" id="0:299"/>
+                        <StraightVertex x="-95.3" y="-145.15" id="0:300"/>
+                        <StraightVertex x="-22.7" y="-136.15" id="0:301"/>
+                        <StraightVertex x="49.9" y="-127.05" id="0:302"/>
+                        <StraightVertex x="140.7" y="-117.95" id="0:303"/>
+                        <StraightVertex x="231.4" y="-99.85" id="0:304"/>
+                        <StraightVertex x="322.2" y="-72.55" id="0:305"/>
+                        <StraightVertex x="376.7" y="-9.04999" id="0:306"/>
+                        <StraightVertex x="403.9" y="54.45" id="0:307"/>
+                        <StraightVertex x="367.6" y="118.05" id="0:308"/>
+                        <StraightVertex x="267.7" y="154.35" id="0:309"/>
+                        <StraightVertex x="195.1" y="172.45" id="0:310"/>
+                        <StraightVertex x="122.5" y="172.45" id="0:311"/>
+                        <StraightVertex x="59" y="154.35" id="0:312"/>
+                        <StraightVertex x="-4.5" y="154.35" id="0:313"/>
+                        <StraightVertex x="-40.8" y="118.05" id="0:314"/>
+                        <StraightVertex x="-95.3" y="81.75" id="0:315"/>
+                        <StraightVertex x="-167.9" y="81.75" id="0:316"/>
+                        <StraightVertex x="-240.5" y="45.45" id="0:317"/>
+                        <StraightVertex x="-276.8" y="9.15002" id="0:318"/>
+                        <StraightVertex x="-331.2" y="-18.15" id="0:319"/>
+                    </PointsPath>
+                    <Fill name="Fill" id="0:320">
+                        <SolidColor colorValue="FFB88A3B" name="Color" id="0:321"/>
+                    </Fill>
+                </Shape>
+            </Node>
+            <Node name="LandBase" id="0:322">
+                <Shape x="973.6" y="569.05" name="path" id="0:323">
+                    <PointsPath isClosed="true" name="Path" id="0:324">
+                        <StraightVertex x="-403.9" y="-45.35" id="0:325"/>
+                        <StraightVertex x="-394.8" y="-127.05" id="0:326"/>
+                        <StraightVertex x="-349.4" y="-163.35" id="0:327"/>
+                        <StraightVertex x="-276.8" y="-172.45" id="0:328"/>
+                        <StraightVertex x="-222.3" y="-145.15" id="0:329"/>
+                        <StraightVertex x="-167.9" y="-163.35" id="0:330"/>
+                        <StraightVertex x="-95.3" y="-145.15" id="0:331"/>
+                        <StraightVertex x="-22.7" y="-136.15" id="0:332"/>
+                        <StraightVertex x="49.9" y="-127.05" id="0:333"/>
+                        <StraightVertex x="140.7" y="-117.95" id="0:334"/>
+                        <StraightVertex x="231.4" y="-99.85" id="0:335"/>
+                        <StraightVertex x="322.2" y="-72.55" id="0:336"/>
+                        <StraightVertex x="376.7" y="-9.04999" id="0:337"/>
+                        <StraightVertex x="403.9" y="54.45" id="0:338"/>
+                        <StraightVertex x="367.6" y="118.05" id="0:339"/>
+                        <StraightVertex x="267.7" y="154.35" id="0:340"/>
+                        <StraightVertex x="195.1" y="172.45" id="0:341"/>
+                        <StraightVertex x="122.5" y="172.45" id="0:342"/>
+                        <StraightVertex x="59" y="154.35" id="0:343"/>
+                        <StraightVertex x="-4.5" y="154.35" id="0:344"/>
+                        <StraightVertex x="-40.8" y="118.05" id="0:345"/>
+                        <StraightVertex x="-95.3" y="81.75" id="0:346"/>
+                        <StraightVertex x="-167.9" y="81.75" id="0:347"/>
+                        <StraightVertex x="-240.5" y="45.45" id="0:348"/>
+                        <StraightVertex x="-276.8" y="9.15002" id="0:349"/>
+                        <StraightVertex x="-331.2" y="-18.15" id="0:350"/>
+                    </PointsPath>
+                    <Fill name="Fill" id="0:351">
+                        <SolidColor colorValue="FFD8C59A" name="Color" id="0:352"/>
+                    </Fill>
+                    <Stroke thickness="3" join="round" name="Stroke" id="0:353">
+                        <SolidColor colorValue="FF9B835A" name="Color" id="0:354"/>
+                    </Stroke>
+                </Shape>
+            </Node>
+        </Node>
+        <Shape x="960" y="540" opacity="0" name="mapBackdrop" id="0:102">
+            <Rectangle originX="0.5" originY="0.5" width="1920" height="1080" name="Path" id="0:355"/>
+            <Fill name="Fill" id="0:356">
+                <SolidColor colorValue="FFC3D0C5" name="Color" id="0:357"/>
+            </Fill>
+        </Shape>
+        <Shape x="960" y="540" name="paperBackdrop" id="0:358">
+            <Rectangle originX="0.5" originY="0.5" width="1920" height="1080" name="Path" id="0:359"/>
+            <Fill name="Fill" id="0:360"><SolidColor colorValue="FFE8D7B3" name="Color" id="0:361"/></Fill>
+        </Shape>
+        <StateMachine name="State Machine 1" id="0:110">
+            <StateMachineLayer name="Layer 1" id="0:111">
+                <AnyState x="200" y="-120" id="0:112"/>
+                <ExitState x="400" y="-120" id="0:113"/>
+                <EntryState id="0:114"><StateTransition stateToId="0:116" id="0:115"/></EntryState>
+                <AnimationState x="200" animationId="0:120" id="0:116"/>
+            </StateMachineLayer>
+        </StateMachine>
+        <LinearAnimation fps="30" duration="900" loopValue="oneShot" name="Benchmark Timeline" id="0:120">
+            <KeyedObject objectId="0:10" id="0:362">
+                <KeyedProperty property="opacity" id="0:363">
+                    <KeyFrameDouble value="0" frame="0" interpolationType="linear" id="0:364"/>
+                    <KeyFrameDouble value="0" frame="120" interpolationType="cubic" id="0:365"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:366"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="138" interpolationType="linear" id="0:367"/>
+                </KeyedProperty>
+                <KeyedProperty property="x" id="0:368">
+                    <KeyFrameDouble value="-96" frame="0" interpolationType="cubic" id="0:369"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:370"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-96" frame="120" interpolationType="cubic" id="0:371"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:372"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-535" frame="270" interpolationType="cubic" id="0:373"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:374"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-122" frame="480" interpolationType="cubic" id="0:375"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:376"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-288" frame="660" interpolationType="cubic" id="0:377"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:378"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="810" interpolationType="cubic" id="0:379"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:380"/></KeyFrameDouble>
+                    <KeyFrameDouble value="0" frame="899" interpolationType="linear" id="0:381"/>
+                </KeyedProperty>
+                <KeyedProperty property="y" id="0:382">
+                    <KeyFrameDouble value="-76" frame="0" interpolationType="cubic" id="0:383"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:384"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-76" frame="120" interpolationType="cubic" id="0:385"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:386"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-364.1" frame="270" interpolationType="cubic" id="0:387"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:388"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-99.9" frame="480" interpolationType="cubic" id="0:389"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:390"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-207" frame="660" interpolationType="cubic" id="0:391"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:392"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-48" frame="810" interpolationType="cubic" id="0:393"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:394"/></KeyFrameDouble>
+                    <KeyFrameDouble value="-20" frame="899" interpolationType="linear" id="0:395"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleX" id="0:396">
+                    <KeyFrameDouble value="1.1" frame="0" interpolationType="cubic" id="0:397"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:398"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.1" frame="120" interpolationType="cubic" id="0:399"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:400"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.45" frame="270" interpolationType="cubic" id="0:401"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:402"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.15" frame="480" interpolationType="cubic" id="0:403"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:404"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.3" frame="660" interpolationType="cubic" id="0:405"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:406"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.05" frame="810" interpolationType="cubic" id="0:407"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:408"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="899" interpolationType="linear" id="0:409"/>
+                </KeyedProperty>
+                <KeyedProperty property="scaleY" id="0:410">
+                    <KeyFrameDouble value="1.1" frame="0" interpolationType="cubic" id="0:411"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:412"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.1" frame="120" interpolationType="cubic" id="0:413"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:414"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.45" frame="270" interpolationType="cubic" id="0:415"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:416"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.15" frame="480" interpolationType="cubic" id="0:417"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:418"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.3" frame="660" interpolationType="cubic" id="0:419"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:420"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1.05" frame="810" interpolationType="cubic" id="0:421"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:422"/></KeyFrameDouble>
+                    <KeyFrameDouble value="1" frame="899" interpolationType="linear" id="0:423"/>
+                </KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:40" id="0:424"><KeyedProperty property="opacity" id="0:425"><KeyFrameDouble value="0" frame="0" id="0:426"/><KeyFrameDouble value="0" frame="138" interpolationType="cubic" id="0:427"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:428"/></KeyFrameDouble><KeyFrameDouble value="0.82" frame="198" interpolationType="cubic" id="0:429"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:430"/></KeyFrameDouble><KeyFrameDouble value="0" frame="270" id="0:431"/><KeyFrameDouble value="0" frame="900" id="0:432"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:41" id="0:433"><KeyedProperty property="opacity" id="0:434"><KeyFrameDouble value="0" frame="0" id="0:435"/><KeyFrameDouble value="0" frame="276" interpolationType="cubic" id="0:436"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:437"/></KeyFrameDouble><KeyFrameDouble value="0.72" frame="420" id="0:438"/><KeyFrameDouble value="0.72" frame="900" id="0:439"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:20" id="0:440">
+                <KeyedProperty property="opacity" id="0:441"><KeyFrameDouble value="1" frame="0" id="0:442"/><KeyFrameDouble value="1" frame="899" id="0:443"/></KeyedProperty>
+            </KeyedObject>
+            <KeyedObject objectId="0:23" id="0:444"><KeyedProperty property="opacity" id="0:445"><KeyFrameDouble value="0" frame="0" id="0:446"/><KeyFrameDouble value="0" frame="138" interpolationType="cubic" id="0:447"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:448"/></KeyFrameDouble><KeyFrameDouble value="1" frame="198" id="0:449"/><KeyFrameDouble value="1" frame="230" interpolationType="cubic" id="0:450"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:451"/></KeyFrameDouble><KeyFrameDouble value="0" frame="270" id="0:452"/><KeyFrameDouble value="0" frame="900" id="0:453"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:22" id="0:454"><KeyedProperty property="opacity" id="0:455"><KeyFrameDouble value="0" frame="0" id="0:456"/><KeyFrameDouble value="0" frame="492" interpolationType="cubic" id="0:457"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:458"/></KeyFrameDouble><KeyFrameDouble value="1" frame="526" id="0:459"/><KeyFrameDouble value="1" frame="900" id="0:460"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:21" id="0:461"><KeyedProperty property="opacity" id="0:462"><KeyFrameDouble value="0" frame="0" id="0:463"/><KeyFrameDouble value="0" frame="516" interpolationType="cubic" id="0:464"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:465"/></KeyFrameDouble><KeyFrameDouble value="1" frame="550" id="0:466"/><KeyFrameDouble value="1" frame="900" id="0:467"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:30" id="0:468"><KeyedProperty property="opacity" id="0:469"><KeyFrameDouble value="0" frame="0" id="0:470"/><KeyFrameDouble value="0" frame="672" interpolationType="cubic" id="0:471"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:472"/></KeyFrameDouble><KeyFrameDouble value="1" frame="750" id="0:473"/><KeyFrameDouble value="0.85" frame="810" interpolationType="cubic" id="0:474"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:475"/></KeyFrameDouble><KeyFrameDouble value="0" frame="870" interpolationType="cubic" id="0:476"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:477"/></KeyFrameDouble><KeyFrameDouble value="0" frame="900" id="0:478"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:50" id="0:479"><KeyedProperty property="opacity" id="0:480"><KeyFrameDouble value="0" frame="0" id="0:481"/><KeyFrameDouble value="0" frame="12" interpolationType="cubic" id="0:482"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:483"/></KeyFrameDouble><KeyFrameDouble value="1" frame="66" id="0:484"/><KeyFrameDouble value="1" frame="100" interpolationType="cubic" id="0:485"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:486"/></KeyFrameDouble><KeyFrameDouble value="0" frame="120" id="0:487"/><KeyFrameDouble value="0" frame="900" id="0:488"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:60" id="0:489"><KeyedProperty property="opacity" id="0:490"><KeyFrameDouble value="0" frame="0" id="0:491"/><KeyFrameDouble value="0" frame="120" interpolationType="cubic" id="0:492"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:493"/></KeyFrameDouble><KeyFrameDouble value="1" frame="138" id="0:494"/><KeyFrameDouble value="1" frame="240" interpolationType="cubic" id="0:495"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:496"/></KeyFrameDouble><KeyFrameDouble value="0" frame="270" id="0:497"/><KeyFrameDouble value="0" frame="900" id="0:498"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:63" id="0:499"><KeyedProperty property="opacity" id="0:500"><KeyFrameDouble value="0" frame="0" id="0:501"/><KeyFrameDouble value="0" frame="276" interpolationType="cubic" id="0:502"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:503"/></KeyFrameDouble><KeyFrameDouble value="1" frame="300" id="0:504"/><KeyFrameDouble value="1" frame="450" interpolationType="cubic" id="0:505"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:506"/></KeyFrameDouble><KeyFrameDouble value="0" frame="480" id="0:507"/><KeyFrameDouble value="0" frame="900" id="0:508"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:66" id="0:509"><KeyedProperty property="opacity" id="0:510"><KeyFrameDouble value="0" frame="0" id="0:511"/><KeyFrameDouble value="0" frame="660" interpolationType="cubic" id="0:512"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:513"/></KeyFrameDouble><KeyFrameDouble value="1" frame="700" id="0:514"/><KeyFrameDouble value="1" frame="770" interpolationType="cubic" id="0:515"><CubicEaseInterpolator x1="0.42" y1="0" x2="1" y2="1" id="0:516"/></KeyFrameDouble><KeyFrameDouble value="0" frame="810" id="0:517"/><KeyFrameDouble value="0" frame="900" id="0:518"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:69" id="0:519"><KeyedProperty property="opacity" id="0:520"><KeyFrameDouble value="0" frame="0" id="0:521"/><KeyFrameDouble value="0" frame="810" interpolationType="cubic" id="0:522"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:523"/></KeyFrameDouble><KeyFrameDouble value="1" frame="852" id="0:524"/><KeyFrameDouble value="1" frame="900" id="0:525"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:101" id="0:526"><KeyedProperty property="opacity" id="0:527"><KeyFrameDouble value="0" frame="0" id="0:528"/><KeyFrameDouble value="0" frame="870" interpolationType="linear" id="0:529"/><KeyFrameDouble value="1" frame="900" id="0:530"/></KeyedProperty></KeyedObject>
+            <KeyedObject objectId="0:102" id="0:531"><KeyedProperty property="opacity" id="0:532"><KeyFrameDouble value="0" frame="0" id="0:533"/><KeyFrameDouble value="0" frame="120" interpolationType="cubic" id="0:534"><CubicEaseInterpolator x1="0.42" y1="0" x2="0.58" y2="1" id="0:535"/></KeyFrameDouble><KeyFrameDouble value="1" frame="138" id="0:536"/></KeyedProperty></KeyedObject>
+        </LinearAnimation>
+        <LayoutComponentStyle name="Artboard Style" id="0:200"/>
+    </Artboard>
+    <FontAsset file="Montserrat.ttf" name="Montserrat" id="0:80"/>
+</Rive>

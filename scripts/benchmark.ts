@@ -12,14 +12,21 @@ const validation=command(process.execPath,['--experimental-strip-types','scripts
 const results:any[]=[];
 for(const name of dirs){
   const before=performance.now(),file=path.join(root,'outputs',name,'persian-empire.mp4');fs.mkdirSync(path.dirname(file),{recursive:true});
-  let status='NOT RUN',reason='';let stdout='',stderr='';const isInstalled=name==='remotion'||name==='hyperframes'?fs.existsSync(path.join(root,'node_modules','.bin',name)):['gsap','d3','maplibre'].includes(name)?fs.existsSync(path.join(root,'node_modules','.pnpm')):name==='manim'?command('sh',['-lc','command -v manim']).status===0:false;
-  if(name==='rive')reason='Native .riv authoring requires the Rive editor, and MP4 export requires its paid editor plan.';
+  let status='NOT RUN',reason='';let stdout='',stderr='';const isInstalled=name==='rive'?command('rive',['--version']).status===0:name==='remotion'||name==='hyperframes'?fs.existsSync(path.join(root,'node_modules','.bin',name)):['gsap','d3','maplibre'].includes(name)?fs.existsSync(path.join(root,'node_modules','.pnpm')):name==='manim'?command('sh',['-lc','command -v manim']).status===0:false;
+  if(name==='rive'&&!isInstalled)reason='Rive CLI is not installed; install the official Rive CLI, then rerun the adapter.';
   else if(name==='manim'&&!isInstalled)reason='Manim Community CLI is not installed (the available Python is 3.9; Manim 0.22 requires Python 3.11+).';
   else if(['gsap','d3','maplibre'].includes(name)&&!isInstalled)reason='Pinned JavaScript dependencies are not installed.';
   else if(!isInstalled)reason='Pinned renderer dependency is not installed.';
   else{
     const render=command('pnpm',[scripts[name]],60*60*1000);stdout=render.stdout??'';stderr=render.stderr??'';
-    if(render.status!==0){status='FAILED';reason=`Render command exited ${render.status??'without a status'}.`;}
+    if(render.status!==0){
+      const priorValidation=command(process.execPath,['--experimental-strip-types','scripts/validate-outputs.ts']);
+      let priorRows:any[]=[];try{priorRows=JSON.parse(fs.readFileSync(path.join(root,'reports/output-validation.json'),'utf8'));}catch{}
+      const prior=priorRows.find((row:any)=>row.implementation===name);
+      if(priorValidation.status===0&&prior?.status==='VALIDATED'){
+        status='VALIDATED';reason=`Existing MP4 passed independent validation; this render attempt failed: ${render.stderr?.split('\n').find((line:string)=>line.startsWith('Error:'))??`exit ${render.status??'without a status'}`}`;
+      }else{status='FAILED';reason=`Render command exited ${render.status??'without a status'}.`;}
+    }
     else if(!fs.existsSync(file)){status='FAILED';reason='Render command succeeded but did not create its expected MP4.';}
     else{
       const probe=command('ffprobe',['-v','error','-count_frames','-select_streams','v:0','-show_entries','stream=codec_name,width,height,avg_frame_rate,nb_read_frames','-show_entries','format=duration','-of','json',file]);

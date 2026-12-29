@@ -16,12 +16,14 @@ Coordinates in `data/locations.json` are approximate modern site coordinates for
 
 ## Visual assets
 
-The visual language is generated from local SVG/CSS shapes and the system Georgia/Arial font stack. No third-party image, font file, music, narration, web tile, or generative media asset is included. This avoids untracked downloads and external asset licensing. A paper-like texture uses procedural SVG noise; it is original project code.
+The visual language is generated from local SVG/CSS shapes. The Rive project includes the Montserrat variable font under the SIL Open Font License; the license text is stored in `implementations/rive/project/Montserrat-OFL.txt`. No third-party image, music, narration, web tile, or generative media asset is included. A paper-like texture uses procedural SVG noise; it is original project code.
 
 ## Technical documentation reviewed
 
 - Remotion CLI and renderer: https://www.remotion.dev/docs/cli and https://www.remotion.dev/docs/renderer
 - Rive editor export: https://rive.app/use-cases/film-tv (editor MP4 export is identified as a paid feature)
+- Rive CLI: https://rive.app/docs/cli (native Rive project build, verification, render, and account push)
+- Montserrat font and SIL Open Font License: https://github.com/google/fonts/tree/main/ofl/montserrat
 - GSAP timeline: https://gsap.com/docs/v3/GSAP/Timeline/
 - Manim Community docs: https://docs.manim.community/en/stable/
 - HyperFrames rendering guide: https://github.com/heygen-com/hyperframes/blob/main/docs/guides/rendering.mdx

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect id="mapBackdrop" width="1920" height="1080" fill="#c3d0c5"/>
+  <g id="MapWorld">
+    <g id="LandBase"><path d="M569.7 523.7 L578.8 442 L624.2 405.7 L696.8 396.6 L751.3 423.9 L805.7 405.7 L878.3 423.9 L950.9 432.9 L1023.5 442 L1114.3 451.1 L1205 469.2 L1295.8 496.5 L1350.3 560 L1377.5 623.5 L1341.2 687.1 L1241.3 723.4 L1168.7 741.5 L1096.1 741.5 L1032.6 723.4 L969.1 723.4 L932.8 687.1 L878.3 650.8 L805.7 650.8 L733.1 614.5 L696.8 578.2 L642.4 550.9 L569.7 523.7 Z" fill="#d8c59a" stroke="#9b835a" stroke-width="3" stroke-linejoin="round"/></g>
+    <g id="Empire"><path d="M569.7 523.7 L578.8 442 L624.2 405.7 L696.8 396.6 L751.3 423.9 L805.7 405.7 L878.3 423.9 L950.9 432.9 L1023.5 442 L1114.3 451.1 L1205 469.2 L1295.8 496.5 L1350.3 560 L1377.5 623.5 L1341.2 687.1 L1241.3 723.4 L1168.7 741.5 L1096.1 741.5 L1032.6 723.4 L969.1 723.4 L932.8 687.1 L878.3 650.8 L805.7 650.8 L733.1 614.5 L696.8 578.2 L642.4 550.9 L569.7 523.7 Z" fill="#b88a3b" opacity="0"/></g>
+    <g id="Homeland"><path d="M969.1 687.1 L987.2 614.5 L1041.7 596.3 L1105.2 632.6 L1096.1 696.1 L1041.7 723.4 L969.1 687.1 Z" fill="#315e70" opacity="0"/></g>
+    <g id="Routes" opacity="0"><g id="royal-road-west"><path d="M588.6 478.7 L633.3 487.4 L696.8 505.5 L751.3 527.3 L805.7 560 L885.9 586.5 L955.5 592.9" fill="none" stroke="#8d4c2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="royal-road-east"><path d="M955.5 592.9 L994.5 605.4 L1039.7 633.7" fill="none" stroke="#8d4c2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+    <g id="Cities" opacity="0"><g id="city-pasargadae"><circle cx="1044.8" cy="629" r="10" fill="#f4e9d1" stroke="#34251b" stroke-width="4"/></g>
+<g id="city-persepolis"><circle cx="1039.7" cy="633.7" r="10" fill="#f4e9d1" stroke="#34251b" stroke-width="4"/></g>
+<g id="city-babylon"><circle cx="885.9" cy="586.5" r="10" fill="#f4e9d1" stroke="#34251b" stroke-width="4"/></g></g>
+  </g>
+</svg>

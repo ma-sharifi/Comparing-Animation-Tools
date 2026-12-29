@@ -31,8 +31,18 @@
   },
   {
     "implementation": "rive",
-    "status": "NOT RUN",
-    "reason": "MP4 output not present"
+    "status": "VALIDATED",
+    "metadata": {
+      "codec": "h264",
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "frames": 900,
+      "duration": 30,
+      "audioPresent": false,
+      "blackIntervals": 0
+    },
+    "reason": ""
   },
   {
     "implementation": "manim",

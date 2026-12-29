@@ -1,0 +1,9 @@
+name: persian_empire_benchmark
+workspace: 1776636  # Mahdi Sharifi's Workspace
+main: PersianEmpire
+logs:
+  file: build/rive.log
+  problems: build/problems.log
+push:
+  projectId: 2118878
+  fileId: 2828761

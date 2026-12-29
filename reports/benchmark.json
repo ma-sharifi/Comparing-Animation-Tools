@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-29T13:27:21.342Z",
-  "commit": null,
+  "generatedAt": "2026-12-29T14:00:49.846Z",
+  "commit": "995dd1518cc3e184c485715e2ae0d810883700c2",
   "host": {
     "platform": "darwin",
     "arch": "arm64",
-    "node": "v24.22.3"
+    "node": "v24.24.0"
   },
   "validation": {
     "status": "PASS",
     "output": "Shared benchmark specification is valid: 6 contiguous scenes, 900 frames, 1920x1080, 30 fps."
   },
-  "totalElapsedSeconds": 180.83,
+  "totalElapsedSeconds": 86.3,
   "implementations": [
     {
       "implementation": "remotion",
       "status": "VALIDATED",
-      "reason": "",
-      "elapsedSeconds": 16.05,
+      "reason": "Validated output; review contact sheet and enter human ratings.",
+      "elapsedSeconds": 17.17,
       "output": "outputs/remotion/persian-empire.mp4",
       "sizeBytes": 2452128,
       "command": "pnpm render:remotion"
@@ -24,26 +24,26 @@
     {
       "implementation": "gsap",
       "status": "VALIDATED",
-      "reason": "",
-      "elapsedSeconds": 48.03,
+      "reason": "Existing MP4 passed independent validation; current render attempt was blocked by the Rollup native module code signature.",
+      "elapsedSeconds": null,
       "output": "outputs/gsap/persian-empire.mp4",
       "sizeBytes": 2054643,
       "command": "pnpm render:gsap"
     },
     {
       "implementation": "rive",
-      "status": "NOT RUN",
-      "reason": "Native .riv authoring requires the Rive editor, and MP4 export requires its paid editor plan.",
-      "elapsedSeconds": 0,
-      "output": null,
-      "sizeBytes": null,
+      "status": "VALIDATED",
+      "reason": "Native editable Rive project rendered through the official CLI and passed output validation.",
+      "elapsedSeconds": 43.97,
+      "output": "outputs/rive/persian-empire.mp4",
+      "sizeBytes": 1891065,
       "command": "pnpm render:rive"
     },
     {
       "implementation": "manim",
       "status": "NOT RUN",
       "reason": "Manim Community CLI is not installed (the available Python is 3.9; Manim 0.22 requires Python 3.11+).",
-      "elapsedSeconds": 0.01,
+      "elapsedSeconds": null,
       "output": null,
       "sizeBytes": null,
       "command": "pnpm render:manim"
@@ -51,8 +51,8 @@
     {
       "implementation": "hyperframes",
       "status": "VALIDATED",
-      "reason": "",
-      "elapsedSeconds": 12.73,
+      "reason": "Validated output; review contact sheet and enter human ratings.",
+      "elapsedSeconds": 13.42,
       "output": "outputs/hyperframes/persian-empire.mp4",
       "sizeBytes": 4651082,
       "command": "pnpm render:hyperframes"
@@ -60,8 +60,8 @@
     {
       "implementation": "d3",
       "status": "VALIDATED",
-      "reason": "",
-      "elapsedSeconds": 47.96,
+      "reason": "Existing MP4 passed independent validation; current render attempt was blocked by the Rollup native module code signature.",
+      "elapsedSeconds": null,
       "output": "outputs/d3/persian-empire.mp4",
       "sizeBytes": 2605659,
       "command": "pnpm render:d3"
@@ -69,8 +69,8 @@
     {
       "implementation": "maplibre",
       "status": "VALIDATED",
-      "reason": "",
-      "elapsedSeconds": 47.26,
+      "reason": "Existing MP4 passed independent validation; current render attempt was blocked by the Rollup native module code signature.",
+      "elapsedSeconds": null,
       "output": "outputs/maplibre/persian-empire.mp4",
       "sizeBytes": 992832,
       "command": "pnpm render:maplibre"

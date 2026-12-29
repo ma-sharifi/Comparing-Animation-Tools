@@ -27,4 +27,4 @@ Manim native dependencies may require `brew install cairo pango ffmpeg` before p
 
 ## Environment inventory
 
-Initial inspection found Node v24.24.0 and pnpm 11.25.0 but no FFmpeg/ffprobe or Manim. FFmpeg 9.1 and the pinned Chrome were subsequently installed for this benchmark run. Manim is still unavailable (the preinstalled Python is 3.9). Rive editor access is not available. Remotion, browser capture, and HyperFrames have been installed and exercised locally.
+Initial inspection found Node v24.24.0 and pnpm 11.25.0 but no FFmpeg/ffprobe or Manim. FFmpeg 9.1 and the pinned Chrome were subsequently installed for this benchmark run. Manim is still unavailable (the preinstalled Python is 3.9). The official Rive CLI 1.16.0 is installed and authenticated to the benchmark workspace, and the project is pushed to the account's Personal Files. Browser sign-in to the Rive editor is required for editor-based MP4 export. Remotion, browser capture, HyperFrames, and the Rive CLI have been exercised locally.
